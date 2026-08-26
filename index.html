@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobConnect - Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Job<span>Connect</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#companies">Companies</a>
+        <button id="darkMode">🌙</button>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div>
+        <p class="small-title">FIND YOUR FUTURE</p>
+        <h1>Find a Job You <span>Love</span></h1>
+        <p>Search thousands of jobs and find your perfect career opportunity.</p>
+
+        <div class="search-box">
+            <input type="text" id="keyword"
+                   placeholder="Job title or keyword">
+
+            <input type="text" id="location"
+                   placeholder="Location">
+
+            <button onclick="searchJobs()">Search Jobs</button>
+        </div>
+    </div>
+</section>
+
+<section id="jobs" class="jobs-section">
+
+    <div class="heading">
+        <div>
+            <p class="small-title">OPPORTUNITIES</p>
+            <h2>Latest Jobs</h2>
+        </div>
+    </div>
+
+    <div class="filters">
+
+        <select id="jobType" onchange="filterJobs()">
+            <option value="">All Job Types</option>
+            <option value="Full Time">Full Time</option>
+            <option value="Part Time">Part Time</option>
+            <option value="Internship">Internship</option>
+            <option value="Remote">Remote</option>
+        </select>
+
+        <select id="experience" onchange="filterJobs()">
+            <option value="">All Experience</option>
+            <option value="Fresher">Fresher</option>
+            <option value="1-2 Years">1-2 Years</option>
+            <option value="2-5 Years">2-5 Years</option>
+        </select>
+
+    </div>
+
+    <div id="jobContainer" class="job-container"></div>
+
+</section>
+
+<section id="companies" class="companies">
+
+    <p class="small-title">EMPLOYERS</p>
+    <h2>Top Companies</h2>
+
+    <div class="company-container">
+
+        <div class="company">
+            <div class="company-icon">T</div>
+            <h3>TechNova</h3>
+            <p>Technology</p>
+        </div>
+
+        <div class="company">
+            <div class="company-icon">I</div>
+            <h3>InnovateX</h3>
+            <p>Software</p>
+        </div>
+
+        <div class="company">
+            <div class="company-icon">F</div>
+            <h3>FinEdge</h3>
+            <p>Finance</p>
+        </div>
+
+        <div class="company">
+            <div class="company-icon">D</div>
+            <h3>DesignHub</h3>
+            <p>Design</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Job Details Modal -->
+
+<div id="jobModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">×</span>
+
+        <div id="jobDetails"></div>
+
+    </div>
+
+</div>
+
+<footer>
+    <h3>JobConnect</h3>
+    <p>© 2026 JobConnect. College Mini Project.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
